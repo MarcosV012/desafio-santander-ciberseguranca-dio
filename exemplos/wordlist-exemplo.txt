@@ -1,0 +1,5 @@
+# Valores fictícios para explicar o conceito de wordlist
+# Não são credenciais reais e não devem ser usados contra sistemas.
+senha-de-exemplo-1
+senha-de-exemplo-2
+senha-de-exemplo-3
